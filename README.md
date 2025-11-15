@@ -1,2 +1,4 @@
 # Price-Prediction-using-Linear-Regression-And-Decision-Tree-Regressor
-Agricultural price prediction helps farmers and vendors make informed decisions. In this project, we analyze historical beetroot price data and build regression models to forecast future prices.
+Beetroot Price Prediction using Machine Learning
+A machine learning project that predicts beetroot prices using Linear Regression and Decision Tree Regressor.
+The project includes data cleaning, preprocessing, exploratory data analysis, feature engineering, model training, and performance evaluation.
